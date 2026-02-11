@@ -1,8 +1,4 @@
-# Large files
-notebooks/GatewayInstall.exe
-*.exe
-
-# Python
+# --- Python Estándar ---
 __pycache__/
 *.py[cod]
 *$py.class
@@ -26,5 +22,3 @@ share/python-wheels/
 *.egg
 MANIFEST
 
-# Jupyter Notebook
-.ipynb_checkpoints
